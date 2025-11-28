@@ -1,0 +1,164 @@
+/**
+ * Core Philosophy: This ruleset enforces a strict user-ownership model for all
+ * user-generated data, while providing public read access to the product catalog.
+ * The primary goal is to ensure that users can only access and manage their
+ * own information, preventing any cross-user data leakage.
+ *
+ * Data Structure: The database is organized into two main top-level collections:
+ * 1. `/products`: A public collection containing all product information,
+ *    readable by anyone. Writes are restricted and intended for admin use only.
+ * 2. `/users/{userId}`: A collection where each document represents a user's
+ *    profile. All sensitive, user-specific data, such as orders, order items,
+ *    and recommendations, are stored in subcollections under this path.
+ *
+ * Key Security Decisions:
+ * - User Isolation: A user's access is strictly confined to their own document
+ *   tree (`/users/{userId}/...`). They cannot read, write, or even list the
+ *   data of other users.
+ * - Public Catalog: The `/products` collection is world-readable to allow any
+ *   client (signed-in or anonymous) to browse the product catalog.
+ * - Admin-Only Writes: All write operations on the public `/products` collection
+ *   are denied by default. These operations should be handled by a trusted
+ *   backend service (e.g., Cloud Functions with service account credentials)
+ *   to manage the product catalog.
+ * - No User Listing: Listing documents in the top-level `/users` collection is
+ *   explicitly forbidden to protect user privacy and prevent enumeration attacks.
+ *
+ * Denormalization for Authorization: To ensure fast and secure authorization,
+ * documents contain denormalized ownership fields. For example, an `Order`
+ * document under `/users/{userId}/orders/{orderId}` also contains a `userId`
+ * field. The rules enforce that this internal field matches the user ID in the
+ * path upon creation and remains immutable during updates.
+ *
+ * Structural Segregation: The design separates public data (`/products`) from
+ * private, user-owned data (`/users`). This segregation simplifies rules,
+ * improves query performance, and enhances security by preventing accidental
+ * exposure of private data in public listing queries.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // -------------------------------------------------------------------------
+    // Helper Functions
+    // -------------------------------------------------------------------------
+
+    /**
+     * Checks if the user is authenticated.
+     */
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    /**
+     * Checks if the requesting user's UID matches the document's owner ID.
+     * @param userId The UID of the user to check for ownership.
+     */
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    /**
+     * Checks if a document exists and if the requesting user is its owner.
+     * Crucial for secure update and delete operations.
+     * @param userId The UID of the user to check for ownership.
+     */
+    function isExistingOwner(userId) {
+      return isOwner(userId) && resource != null;
+    }
+
+    // -------------------------------------------------------------------------
+    // Collection Rules
+    // -------------------------------------------------------------------------
+
+    /**
+     * @description Publicly readable product catalog. Writes are disabled to be
+     *              handled by a trusted admin backend.
+     * @path        /products/{productId}
+     * @allow       (get) Any signed-in or anonymous user can read a product.
+     * @deny        (create) A user attempts to add a new product.
+     * @principle   Enforces a public read-only pattern for globally shared data.
+     *              Administrative tasks are deferred to a secure backend.
+     */
+    match /products/{productId} {
+      allow get: if true;
+      allow list: if true;
+      allow create: if false; // TODO: Implement admin-only write access via custom claims or a trusted backend.
+      allow update: if false; // TODO: Implement admin-only write access via custom claims or a trusted backend.
+      allow delete: if false; // TODO: Implement admin-only write access via custom claims or a trusted backend.
+    }
+
+    /**
+     * @description User profile documents. Users can create their own profile
+     *              and manage it, but cannot see or interact with others' profiles.
+     * @path        /users/{userId}
+     * @allow       (create) A new user with auth UID 'user_123' creates their
+     *              own profile at /users/user_123.
+     * @deny        (get) User 'user_123' tries to read /users/user_456.
+     * @principle   Restricts access to a user's own data tree using path-based
+     *              ownership, and prevents user enumeration.
+     */
+    match /users/{userId} {
+      allow get: if isOwner(userId);
+      allow list: if false;
+      allow create: if isOwner(userId) && request.resource.data.id == userId;
+      allow update: if isExistingOwner(userId) && request.resource.data.id == resource.data.id;
+      allow delete: if false; // Deleting the root user doc is disallowed for safety.
+      
+      /**
+       * @description A user's orders. Only the owner can view or manage them.
+       * @path        /users/{userId}/orders/{orderId}
+       * @allow       (create) User 'user_123' creates a new order in their own
+       *              subcollection, ensuring the order data contains 'userId: "user_123"'.
+       * @deny        (list) User 'user_456' tries to list orders from
+       *              /users/user_123/orders.
+       * @principle   Enforces strict ownership on a user's subcollections and validates
+       *              relational integrity via denormalized ownership fields.
+       */
+      match /orders/{orderId} {
+        allow get: if isOwner(userId);
+        allow list: if isOwner(userId);
+        allow create: if isOwner(userId) && request.resource.data.userId == userId;
+        allow update: if isExistingOwner(userId) && request.resource.data.userId == resource.data.userId;
+        allow delete: if isExistingOwner(userId);
+
+        /**
+         * @description The items within a user's order. Access is inherited from
+         *              the parent order and user.
+         * @path        /users/{userId}/orders/{orderId}/orderItems/{orderItemId}
+         * @allow       (get) User 'user_123' reads an item from one of their own orders.
+         * @deny        (update) User 'user_123' tries to update an item in an order
+         *              belonging to 'user_456'.
+         * @principle   Secures nested subcollections by checking ownership at the
+         *              top of the user's data tree.
+         */
+        match /orderItems/{orderItemId} {
+          allow get: if isOwner(userId);
+          allow list: if isOwner(userId);
+          allow create: if isOwner(userId) && request.resource.data.orderId == orderId;
+          allow update: if isExistingOwner(userId) && request.resource.data.orderId == resource.data.orderId;
+          allow delete: if isExistingOwner(userId);
+        }
+      }
+
+      /**
+       * @description Product recommendations for a specific user.
+       * @path        /users/{userId}/recommendations/{recommendationId}
+       * @allow       (list) User 'user_123' lists their own recommendations.
+       * @deny        (create) A backend process tries to create a recommendation
+       *              for 'user_123' without proper authentication.
+       * @principle   Ensures personal data like recommendations are private and
+       *              tied directly to the user's identity.
+       */
+      match /recommendations/{recommendationId} {
+        allow get: if isOwner(userId);
+        allow list: if isOwner(userId);
+        // Recommendations are likely created by a backend service.
+        // For prototyping, allow the user to create them, but this could be locked down.
+        allow create: if isOwner(userId) && request.resource.data.userId == userId;
+        allow update: if isExistingOwner(userId) && request.resource.data.userId == resource.data.userId;
+        allow delete: if isExistingOwner(userId);
+      }
+    }
+  }
+}

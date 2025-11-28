@@ -1,0 +1,317 @@
+{
+  "entities": {
+    "Product": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Product",
+      "type": "object",
+      "description": "Represents a shoe product available for sale.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the product."
+        },
+        "brand": {
+          "type": "string",
+          "description": "The brand of the shoe."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the shoe model."
+        },
+        "description": {
+          "type": "string",
+          "description": "A detailed description of the shoe."
+        },
+        "price": {
+          "type": "number",
+          "description": "The price of the shoe."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the shoe's image.",
+          "format": "uri"
+        },
+        "stockLevel": {
+          "type": "number",
+          "description": "The current stock level of the product."
+        },
+        "sizes": {
+          "type": "array",
+          "description": "Available sizes for the shoe.",
+          "items": {
+            "type": "number"
+          }
+        },
+        "category": {
+          "type": "string",
+          "description": "The category of shoes this product belongs to (e.g., running, casual, formal)."
+        }
+      },
+      "required": [
+        "id",
+        "brand",
+        "name",
+        "description",
+        "price",
+        "imageUrl",
+        "stockLevel",
+        "sizes",
+        "category"
+      ]
+    },
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a customer account.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user."
+        },
+        "firstName": {
+          "type": "string",
+          "description": "The user's first name."
+        },
+        "lastName": {
+          "type": "string",
+          "description": "The user's last name."
+        },
+        "email": {
+          "type": "string",
+          "description": "The user's email address.",
+          "format": "email"
+        },
+        "address": {
+          "type": "string",
+          "description": "The user's shipping address."
+        },
+        "phone": {
+          "type": "string",
+          "description": "The user's phone number."
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "email",
+        "address",
+        "phone"
+      ]
+    },
+    "Order": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Order",
+      "type": "object",
+      "description": "Represents a customer order.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the order."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Order)"
+        },
+        "orderDate": {
+          "type": "string",
+          "description": "The date the order was placed.",
+          "format": "date-time"
+        },
+        "totalAmount": {
+          "type": "number",
+          "description": "The total amount of the order."
+        },
+        "status": {
+          "type": "string",
+          "description": "The status of the order (e.g., pending, processing, shipped, delivered)."
+        },
+        "shippingAddress": {
+          "type": "string",
+          "description": "The shipping address for the order."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "orderDate",
+        "totalAmount",
+        "status",
+        "shippingAddress"
+      ]
+    },
+    "OrderItem": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "OrderItem",
+      "type": "object",
+      "description": "Represents an item within an order.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the order item."
+        },
+        "orderId": {
+          "type": "string",
+          "description": "Reference to Order. (Relationship: Order 1:N OrderItem)"
+        },
+        "productId": {
+          "type": "string",
+          "description": "Reference to Product. (Relationship: Product 1:N OrderItem)"
+        },
+        "quantity": {
+          "type": "number",
+          "description": "The quantity of the product in the order item."
+        },
+        "price": {
+          "type": "number",
+          "description": "The price of the product at the time of the order."
+        }
+      },
+      "required": [
+        "id",
+        "orderId",
+        "productId",
+        "quantity",
+        "price"
+      ]
+    },
+    "Recommendation": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Recommendation",
+      "type": "object",
+      "description": "Represents a product recommendation for a user.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the recommendation."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Recommendation)"
+        },
+        "productId": {
+          "type": "string",
+          "description": "Reference to Product. (Relationship: Product 1:N Recommendation)"
+        },
+        "score": {
+          "type": "number",
+          "description": "The recommendation score (higher is better)."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "productId",
+        "score"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/products/{productId}",
+        "definition": {
+          "entityName": "Product",
+          "schema": {
+            "$ref": "#/backend/entities/Product"
+          },
+          "description": "Stores product information. 'productId' is the unique identifier for each product.",
+          "params": [
+            {
+              "name": "productId",
+              "description": "The unique identifier of the product."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "User",
+          "schema": {
+            "$ref": "#/backend/entities/User"
+          },
+          "description": "Stores user profile information. 'userId' corresponds to the Firebase Authentication UID.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user, matching the Firebase Auth UID."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/orders/{orderId}",
+        "definition": {
+          "entityName": "Order",
+          "schema": {
+            "$ref": "#/backend/entities/Order"
+          },
+          "description": "Stores order information for a specific user. The order is placed as a subcollection under the user to maintain order ownership. Includes denormalized `userId` for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user who placed the order."
+            },
+            {
+              "name": "orderId",
+              "description": "The unique identifier of the order."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/orders/{orderId}/orderItems/{orderItemId}",
+        "definition": {
+          "entityName": "OrderItem",
+          "schema": {
+            "$ref": "#/backend/entities/OrderItem"
+          },
+          "description": "Stores individual items within an order.  Located as a subcollection of orders to establish the 1:N relationship. Includes denormalized `orderId` and `userId` for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user who placed the order."
+            },
+            {
+              "name": "orderId",
+              "description": "The unique identifier of the order."
+            },
+            {
+              "name": "orderItemId",
+              "description": "The unique identifier of the order item."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/recommendations/{recommendationId}",
+        "definition": {
+          "entityName": "Recommendation",
+          "schema": {
+            "$ref": "#/backend/entities/Recommendation"
+          },
+          "description": "Stores product recommendations for a specific user.  Located as a subcollection of users to establish the 1:N relationship. Includes denormalized `userId` for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user for whom the recommendation is made."
+            },
+            {
+              "name": "recommendationId",
+              "description": "The unique identifier of the recommendation."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore data structure is designed to support the SepatuHub application's features, including product catalog, inventory management, order processing, customer accounts, and AI-powered product recommendations. The design prioritizes security, scalability, and debuggability by adhering to the principles of Authorization Independence, Clarity of Intent, DBAC (Database-Based Access Control), and QAPs (Rules are not Filters).\n\n**Authorization Independence:** To eliminate hierarchical authorization dependencies and enable atomic operations, key authorization attributes are denormalized. For example, order documents are placed under the user's document (users/{userId}/orders/{orderId}), ensuring that access control for orders is directly tied to the user's identity. Recommendation documents are also located under the user's profile.\n\n**Structural Segregation:** Data with different access needs are separated into different collections. Product data is stored in the `/products` collection, accessible for reading by all users but only modifiable by administrators (roles managed outside of the database using Firebase Authentication and/or Cloud Functions). User profile data is stored under `/users/{userId}`, ensuring only the user can modify their own profile.\n\n**Access Modeling:** Path-based ownership (`/users/{userId}/orders/{orderId}`) is used for user-owned data (orders). This structure allows simple and efficient security rules based on the `request.auth.uid`.\n\n**QAPs (Rules are not Filters):** Secure list operations are supported by segregating data based on access needs. For example, listing products does not require filtering based on user roles, as all products are readable by all users.\n\n**Invariants:** The structure supports data integrity by enforcing ownership (user-order relationship), timestamps (orderDate), and denormalized data (product details within order items).\n\nThis structure provides a balance between data organization and security, enabling efficient queries and straightforward security rule implementation."
+  }
+}
