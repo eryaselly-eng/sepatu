@@ -3,157 +3,157 @@
     {
       "id": "1",
       "description": "Stylish blue running shoe",
-      "imageUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop",
       "imageHint": "running shoe"
     },
     {
       "id": "2",
       "description": "Side view of a blue running shoe",
-      "imageUrl": "https://images.unsplash.com/photo-1552745026-b9c0536969d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1552745026-b9c0536969d0?w=600&h=600&fit=crop",
       "imageHint": "shoe profile"
     },
     {
       "id": "3",
       "description": "White lifestyle sneaker with orange accents",
-      "imageUrl": "https://images.unsplash.com/photo-1595805737846-ab795bc2c782?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1595805737846-ab795bc2c782?w=600&h=600&fit=crop",
       "imageHint": "white sneaker"
     },
     {
       "id": "4",
       "description": "Top-down view of a white lifestyle sneaker",
-      "imageUrl": "https://images.unsplash.com/photo-1651013691313-81b822df0044?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1651013691313-81b822df0044?w=600&h=600&fit=crop",
       "imageHint": "sneaker top"
     },
     {
       "id": "5",
       "description": "High-top basketball shoe in black and red",
-      "imageUrl": "https://images.unsplash.com/photo-1552346094-2931da8b4091?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1552346094-2931da8b4091?w=600&h=600&fit=crop",
       "imageHint": "basketball shoe"
     },
     {
       "id": "6",
       "description": "Detail of the sole of a basketball shoe",
-      "imageUrl": "https://images.unsplash.com/photo-1724921196688-6b899de1ce69?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1724921196688-6b899de1ce69?w=600&h=600&fit=crop",
       "imageHint": "shoe sole"
     },
     {
       "id": "7",
       "description": "Minimalist black running shoe",
-      "imageUrl": "https://images.unsplash.com/photo-1661332445185-6e2ca6754fc4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1661332445185-6e2ca6754fc4?w=600&h=600&fit=crop",
       "imageHint": "black shoe"
     },
     {
       "id": "8",
       "description": "A person tying the laces of a black running shoe",
-      "imageUrl": "https://images.unsplash.com/photo-1621561248577-5695129fb3b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1621561248577-5695129fb3b0?w=600&h=600&fit=crop",
       "imageHint": "tying shoe"
     },
     {
       "id": "9",
       "description": "Classic canvas shoe in navy blue",
-      "imageUrl": "https://images.unsplash.com/photo-1653708807258-c97bc1ec3629?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1653708807258-c97bc1ec3629?w=600&h=600&fit=crop",
       "imageHint": "canvas shoe"
     },
     {
       "id": "10",
       "description": "Lifestyle shot of canvas shoes on pavement",
-      "imageUrl": "https://images.unsplash.com/photo-1696954895463-343839741541?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1696954895463-343839741541?w=600&h=600&fit=crop",
       "imageHint": "shoes lifestyle"
     },
     {
       "id": "11",
       "description": "Performance basketball shoe with bright colors",
-      "imageUrl": "https://images.unsplash.com/photo-1580894530783-559dece3d9a4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1580894530783-559dece3d9a4?w=600&h=600&fit=crop",
       "imageHint": "colorful shoe"
     },
     {
       "id": "12",
       "description": "Action shot of a basketball shoe on a court",
-      "imageUrl": "https://images.unsplash.com/photo-1700319021396-95aec8e168ac?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1700319021396-95aec8e168ac?w=600&h=600&fit=crop",
       "imageHint": "basketball action"
     },
     {
       "id": "13",
       "description": "Trail running shoe with a rugged sole",
-      "imageUrl": "https://images.unsplash.com/photo-1739132268693-8ba353f0959c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1739132268693-8ba353f0959c?w=600&h=600&fit=crop",
       "imageHint": "trail shoe"
     },
     {
       "id": "14",
       "description": "Close-up of the texture of a trail running shoe",
-      "imageUrl": "https://images.unsplash.com/photo-1577983127195-95ada1fa7387?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1577983127195-95ada1fa7387?w=600&h=600&fit=crop",
       "imageHint": "shoe texture"
     },
     {
       "id": "15",
       "description": "Retro-style sneaker in pastel colors",
-      "imageUrl": "https://images.unsplash.com/photo-1544723006-344731c25d49?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1544723006-344731c25d49?w=600&h=600&fit=crop",
       "imageHint": "retro sneaker"
     },
     {
       "id": "16",
       "description": "A collection of retro sneakers",
-      "imageUrl": "https://images.unsplash.com/photo-1758665630748-08141996c144?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1758665630748-08141996c144?w=600&h=600&fit=crop",
       "imageHint": "sneaker collection"
     },
     {
       "id": "17",
       "description": "Nike Phantom GT football boot on a clean background",
-      "imageUrl": "https://images.unsplash.com/photo-1628106732997-2a818359480a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1628106732997-2a818359480a?w=600&h=600&fit=crop",
       "imageHint": "nike football"
     },
     {
       "id": "18",
       "description": "Side profile of a Nike football boot",
-      "imageUrl": "https://images.unsplash.com/photo-1628106733075-fc6b139151e1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1628106733075-fc6b139151e1?w=600&h=600&fit=crop",
       "imageHint": "nike boot"
     },
     {
       "id": "19",
       "description": "Adidas Predator football boot in black and red",
-      "imageUrl": "https://images.unsplash.com/photo-1630107252838-0805c8779679?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1630107252838-0805c8779679?w=600&h=600&fit=crop",
       "imageHint": "adidas predator"
     },
     {
       "id": "20",
       "description": "A football player wearing Adidas boots",
-      "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=600&fit=crop",
       "imageHint": "football game"
     },
     {
       "id": "21",
       "description": "White and blue Ortuseight football boots",
-      "imageUrl": "https://images.unsplash.com/photo-1595950653106-60904f36224a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1595950653106-60904f36224a?w=600&h=600&fit=crop",
       "imageHint": "white boots"
     },
     {
       "id": "22",
       "description": "Pair of white and blue football boots",
-      "imageUrl": "https://images.unsplash.com/photo-1521401243513-3957597b9b18?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1521401243513-3957597b9b18?w=600&h=600&fit=crop",
       "imageHint": "football pair"
     },
     {
       "id": "23",
       "description": "Black football boots with neon green details",
-      "imageUrl": "https://images.unsplash.com/photo-1574634534809-178a70a39283?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1574634534809-178a70a39283?w=600&h=600&fit=crop",
       "imageHint": "black boots"
     },
     {
       "id": "24",
       "description": "A player preparing to kick a ball",
-      "imageUrl": "https://images.unsplash.com/photo-1551918120-0043a6029338?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1551918120-0043a6029338?w=600&h=600&fit=crop",
       "imageHint": "player kick"
     },
     {
       "id": "25",
       "description": "Red and black Mills football boots",
-      "imageUrl": "https://images.unsplash.com/photo-1558964344-87f167a57c15?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1558964344-87f167a57c15?w=600&h=600&fit=crop",
       "imageHint": "red boots"
     },
     {
       "id": "26",
       "description": "A player in red boots on the field",
-      "imageUrl": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600&h=600&fit=crop",
       "imageHint": "player field"
     }
   ]
