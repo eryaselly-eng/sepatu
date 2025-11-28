@@ -27,6 +27,18 @@ export default function SizeGuidePage() {
           </TableHeader>
           <TableBody>
             <TableRow>
+              <TableCell>38</TableCell>
+              <TableCell>6</TableCell>
+              <TableCell>5</TableCell>
+              <TableCell>23.5</TableCell>
+            </TableRow>
+            <TableRow>
+              <TableCell>39</TableCell>
+              <TableCell>6.5</TableCell>
+              <TableCell>5.5</TableCell>
+              <TableCell>24.5</TableCell>
+            </TableRow>
+            <TableRow>
               <TableCell>40</TableCell>
               <TableCell>7</TableCell>
               <TableCell>6</TableCell>
