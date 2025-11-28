@@ -45,6 +45,12 @@ const nextConfig: NextConfig = {
         hostname: 'down-id.img.susercontent.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.tokopedia.net',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
