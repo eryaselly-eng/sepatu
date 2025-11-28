@@ -27,15 +27,17 @@ export function Footer() {
           <div>
             <h3 className="font-headline font-semibold mb-4">Support</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">Contact Us</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">FAQ</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">Shipping & Returns</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">Size Guide</Link></li>
+              <li><Link href="/contact" className="text-muted-foreground hover:text-foreground">Contact Us</Link></li>
+              <li><Link href="/faq" className="text-muted-foreground hover:text-foreground">FAQ</Link></li>
+              <li><Link href="/shipping-returns" className="text-muted-foreground hover:text-foreground">Shipping & Returns</Link></li>
+              <li><Link href="/size-guide" className="text-muted-foreground hover:text-foreground">Size Guide</Link></li>
             </ul>
           </div>
           <div>
-            <h3 className="font-headline font-semibold mb-4">Follow Us</h3>
-            <p className="text-muted-foreground text-sm">Stay up to date with the latest trends and offers.</p>
+            <h3 className="font-headline font-semibold mb-4">Company</h3>
+             <ul className="space-y-2 text-sm">
+              <li><Link href="/about" className="text-muted-foreground hover:text-foreground">About Us</Link></li>
+            </ul>
           </div>
         </div>
         <div className="mt-12 pt-8 border-t">
