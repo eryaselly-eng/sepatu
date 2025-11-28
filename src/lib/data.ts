@@ -98,7 +98,7 @@ export const products: Product[] = [
     price: 485000,
     sizes: [8, 9, 10, 11, 12],
     images: [PlaceHolderImages[16], PlaceHolderImages[17]],
-    category: 'Football',
+    category: 'Sepak Bola',
   },
   {
     id: 'adidas-predator',
@@ -108,7 +108,7 @@ export const products: Product[] = [
     price: 495000,
     sizes: [7, 8, 9, 10, 11],
     images: [PlaceHolderImages[18], PlaceHolderImages[19]],
-    category: 'Football',
+    category: 'Sepak Bola',
   },
   {
     id: 'ortuseight-catalyst',
@@ -118,7 +118,7 @@ export const products: Product[] = [
     price: 389000,
     sizes: [8, 9, 10, 11],
     images: [PlaceHolderImages[20], PlaceHolderImages[21]],
-    category: 'Football',
+    category: 'Sepak Bola',
   },
   {
     id: 'specs-lights-out',
@@ -128,7 +128,7 @@ export const products: Product[] = [
     price: 420000,
     sizes: [8, 9, 10, 11, 12],
     images: [PlaceHolderImages[22], PlaceHolderImages[23]],
-    category: 'Football',
+    category: 'Sepak Bola',
   },
   {
     id: 'mills-troya',
@@ -138,7 +138,7 @@ export const products: Product[] = [
     price: 350000,
     sizes: [7, 8, 9, 10, 11],
     images: [PlaceHolderImages[24], PlaceHolderImages[25]],
-    category: 'Football',
+    category: 'Sepak Bola',
   },
 ];
 

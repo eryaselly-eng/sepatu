@@ -10,7 +10,7 @@ const navLinks = [
   { href: '/category/running', label: 'Running' },
   { href: '/category/lifestyle', label: 'Lifestyle' },
   { href: '/category/basketball', label: 'Basketball' },
-  { href: '/category/football', label: 'Sepak Bola' },
+  { href: '/category/sepak-bola', label: 'Sepak Bola' },
 ];
 
 export function Header() {

@@ -21,7 +21,7 @@ export function Footer() {
               <li><Link href="/category/running" className="text-muted-foreground hover:text-foreground">Running</Link></li>
               <li><Link href="/category/lifestyle" className="text-muted-foreground hover:text-foreground">Lifestyle</Link></li>
               <li><Link href="/category/basketball" className="text-muted-foreground hover:text-foreground">Basketball</Link></li>
-              <li><Link href="/category/football" className="text-muted-foreground hover:text-foreground">Sepak Bola</Link></li>
+              <li><Link href="/category/sepak-bola" className="text-muted-foreground hover:text-foreground">Sepak Bola</Link></li>
             </ul>
           </div>
           <div>

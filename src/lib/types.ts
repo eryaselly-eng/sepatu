@@ -8,7 +8,7 @@ export type Product = {
   price: number;
   sizes: number[];
   images: ImagePlaceholder[];
-  category: 'Running' | 'Lifestyle' | 'Basketball' | 'Football';
+  category: 'Running' | 'Lifestyle' | 'Basketball' | 'Sepak Bola';
 };
 
 export type CartItem = {
