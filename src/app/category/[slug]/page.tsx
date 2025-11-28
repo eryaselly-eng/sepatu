@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button';
 
 function capitalize(str: string) {
   if (!str) return '';
-  return str.charAt(0).toUpperCase() + str.slice(1);
+  return str.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
 }
 
 export default function CategoryPage() {
@@ -20,7 +20,7 @@ export default function CategoryPage() {
   const categoryName = capitalize(slug);
 
   const categoryProducts = products.filter(
-    (product) => product.category.toLowerCase() === slug
+    (product) => product.category.toLowerCase().replace(/\s+/g, '-') === slug
   );
 
   return (
