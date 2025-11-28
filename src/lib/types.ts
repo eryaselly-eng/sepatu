@@ -1,0 +1,19 @@
+import type { ImagePlaceholder } from './placeholder-images';
+
+export type Product = {
+  id: string;
+  name: string;
+  brand: string;
+  description: string;
+  price: number;
+  sizes: number[];
+  images: ImagePlaceholder[];
+  category: 'Running' | 'Lifestyle' | 'Basketball';
+};
+
+export type CartItem = {
+  id: string; // A unique ID for the cart item, e.g., `${productId}-${size}`
+  product: Product;
+  size: number;
+  quantity: number;
+};

@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Stylish blue running shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxydW5uaW5nJTIwc2hvZXxlbnwwfHx8fDE3NjQyNjM1ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoe"
+    },
+    {
+      "id": "2",
+      "description": "Side view of a blue running shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1552745026-b9c0536969d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaG9lJTIwcHJvZmlsZXxlbnwwfHx8fDE3NjQzMDUxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe profile"
+    },
+    {
+      "id": "3",
+      "description": "White lifestyle sneaker with orange accents",
+      "imageUrl": "https://images.unsplash.com/photo-1595805737846-ab795bc2c782?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBzbmVha2VyfGVufDB8fHx8MTc2NDMwNTExNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white sneaker"
+    },
+    {
+      "id": "4",
+      "description": "Top-down view of a white lifestyle sneaker",
+      "imageUrl": "https://images.unsplash.com/photo-1651013691313-81b822df0044?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbmVha2VyJTIwdG9wfGVufDB8fHx8MTc2NDMwNTExNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneaker top"
+    },
+    {
+      "id": "5",
+      "description": "High-top basketball shoe in black and red",
+      "imageUrl": "https://images.unsplash.com/photo-1552346094-2931da8b4091?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3NjQyMjM1MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball shoe"
+    },
+    {
+      "id": "6",
+      "description": "Detail of the sole of a basketball shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1724921196688-6b899de1ce69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaG9lJTIwc29sZXxlbnwwfHx8fDE3NjQyODk0MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe sole"
+    },
+    {
+      "id": "7",
+      "description": "Minimalist black running shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1661332445185-6e2ca6754fc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibGFjayUyMHNob2V8ZW58MHx8fHwxNzY0MjIzNTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black shoe"
+    },
+    {
+      "id": "8",
+      "description": "A person tying the laces of a black running shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1621561248577-5695129fb3b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0eWluZyUyMHNob2V8ZW58MHx8fHwxNzY0MzA1MTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tying shoe"
+    },
+    {
+      "id": "9",
+      "description": "Classic canvas shoe in navy blue",
+      "imageUrl": "https://images.unsplash.com/photo-1653708807258-c97bc1ec3629?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW52YXMlMjBzaG9lfGVufDB8fHx8MTc2NDMwNTExNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canvas shoe"
+    },
+    {
+      "id": "10",
+      "description": "Lifestyle shot of canvas shoes on pavement",
+      "imageUrl": "https://images.unsplash.com/photo-1696954895463-343839741541?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2hvZXMlMjBsaWZlc3R5bGV8ZW58MHx8fHwxNzY0MzA1MTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoes lifestyle"
+    },
+    {
+      "id": "11",
+      "description": "Performance basketball shoe with bright colors",
+      "imageUrl": "https://images.unsplash.com/photo-1580894530783-559dece3d9a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2xvcmZ1bCUyMHNob2V8ZW58MHx8fHwxNzY0MjIxODc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful shoe"
+    },
+    {
+      "id": "12",
+      "description": "Action shot of a basketball shoe on a court",
+      "imageUrl": "https://images.unsplash.com/photo-1700319021396-95aec8e168ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwYWN0aW9ufGVufDB8fHx8MTc2NDMwNTExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball action"
+    },
+    {
+      "id": "13",
+      "description": "Trail running shoe with a rugged sole",
+      "imageUrl": "https://images.unsplash.com/photo-1739132268693-8ba353f0959c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmFpbCUyMHNob2V8ZW58MHx8fHwxNzY0MzA1MTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trail shoe"
+    },
+    {
+      "id": "14",
+      "description": "Close-up of the texture of a trail running shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1577983127195-95ada1fa7387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzaG9lJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjQzMDUxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe texture"
+    },
+    {
+      "id": "15",
+      "description": "Retro-style sneaker in pastel colors",
+      "imageUrl": "https://images.unsplash.com/photo-1544723006-344731c25d49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXRybyUyMHNuZWFrZXJ8ZW58MHx8fHwxNzY0MzA1MTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retro sneaker"
+    },
+    {
+      "id": "16",
+      "description": "A collection of retro sneakers",
+      "imageUrl": "https://images.unsplash.com/photo-1758665630748-08141996c144?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbmVha2VyJTIwY29sbGVjdGlvbnxlbnwwfHx8fDE3NjQzMDUxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneaker collection"
+    }
+  ]
 }
