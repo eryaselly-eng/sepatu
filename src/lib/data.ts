@@ -90,6 +90,26 @@ export const products: Product[] = [
     images: [PlaceHolderImages[14], PlaceHolderImages[15]],
     category: 'Lifestyle',
   },
+  {
+    id: 'field-predator',
+    name: 'Field Predator',
+    brand: 'Goal Kickers',
+    description: 'Designed for precision and power on the football pitch. The Field Predator features a synthetic upper with texturing for enhanced ball control, and a stud configuration built for firm ground.',
+    price: 485000,
+    sizes: [8, 9, 10, 11, 12],
+    images: [PlaceHolderImages[16], PlaceHolderImages[17]],
+    category: 'Football',
+  },
+  {
+    id: 'sprint-striker',
+    name: 'Sprint Striker',
+    brand: 'Goal Kickers',
+    description: 'Leave defenders in the dust with the Sprint Striker. Its lightweight construction and streamlined design are built for speed. The outsole provides aggressive traction for quick cuts and acceleration.',
+    price: 465000,
+    sizes: [7, 8, 9, 10, 11],
+    images: [PlaceHolderImages[18], PlaceHolderImages[19]],
+    category: 'Football',
+  },
 ];
 
 export function getProductById(id: string) {

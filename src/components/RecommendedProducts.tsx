@@ -1,10 +1,11 @@
 import { getProductRecommendations } from '@/ai/flows/ai-product-recommendations';
 import { getProductById, products } from '@/lib/data';
 import { ProductCard } from './ProductCard';
+import { Product } from '@/lib/types';
 
 type RecommendedProductsProps = {
   currentProductId: string;
-  category: 'Running' | 'Lifestyle' | 'Basketball';
+  category: Product['category'];
 };
 
 async function RecommendedProducts({ currentProductId, category }: RecommendedProductsProps) {

@@ -18,10 +18,10 @@ export function Footer() {
           <div>
             <h3 className="font-headline font-semibold mb-4">Shop</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">Running</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">Lifestyle</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">Basketball</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-foreground">New Arrivals</Link></li>
+              <li><Link href="/category/running" className="text-muted-foreground hover:text-foreground">Running</Link></li>
+              <li><Link href="/category/lifestyle" className="text-muted-foreground hover:text-foreground">Lifestyle</Link></li>
+              <li><Link href="/category/basketball" className="text-muted-foreground hover:text-foreground">Basketball</Link></li>
+              <li><Link href="/category/football" className="text-muted-foreground hover:text-foreground">Sepak Bola</Link></li>
             </ul>
           </div>
           <div>
