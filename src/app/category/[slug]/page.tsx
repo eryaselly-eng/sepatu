@@ -8,7 +8,7 @@ import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
-function-capitalize(str: string) {
+function capitalize(str: string) {
   if (!str) return '';
   return str.charAt(0).toUpperCase() + str.slice(1);
 }
