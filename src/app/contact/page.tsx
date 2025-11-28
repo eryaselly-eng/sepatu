@@ -23,8 +23,8 @@ export default function ContactPage() {
             <p className="text-muted-foreground">
               Send us an email and we'll get back to you shortly.
             </p>
-            <a href="mailto:support@sepatuhub.com" className="text-primary font-semibold mt-4 block hover:underline">
-              support@sepatuhub.com
+            <a href="mailto:asse181086@gmail.com" className="text-primary font-semibold mt-4 block hover:underline">
+              asse181086@gmail.com
             </a>
           </CardContent>
         </Card>
@@ -40,8 +40,8 @@ export default function ContactPage() {
             <p className="text-muted-foreground">
               Speak to our customer service team during business hours.
             </p>
-            <a href="tel:+62215550123" className="text-primary font-semibold mt-4 block hover:underline">
-              +62 21 555 0123
+            <a href="tel:085768312188" className="text-primary font-semibold mt-4 block hover:underline">
+              085768312188
             </a>
           </CardContent>
         </Card>
@@ -58,7 +58,7 @@ export default function ContactPage() {
               Find our main office at the address below.
             </p>
             <p className="font-semibold mt-4 text-foreground">
-              Jl. Jenderal Sudirman Kav. 52-53, Jakarta Selatan
+              Desa Batumarta 1, Kecamatan Lubuk Raja, Kabupaten OKU, Sumatera Selatan
             </p>
           </CardContent>
         </Card>
