@@ -33,6 +33,12 @@ const nextConfig: NextConfig = {
         hostname: 'filebroker-cdn.lazada.co.id',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'mills.co.id',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
