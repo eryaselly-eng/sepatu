@@ -5,8 +5,6 @@ import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Home() {
-  const featuredProducts = products.slice(0, 8);
-
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8">
       <section className="text-center py-16 md:py-24">
@@ -24,9 +22,9 @@ export default function Home() {
       </section>
 
       <section id="products" className="py-12">
-        <h2 className="font-headline text-3xl font-bold text-center mb-10">Featured Products</h2>
+        <h2 className="font-headline text-3xl font-bold text-center mb-10">All Products</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-          {featuredProducts.map((product) => (
+          {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>
