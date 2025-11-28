@@ -155,6 +155,18 @@
       "description": "A player in red boots on the field",
       "imageUrl": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600&h=600&fit=crop",
       "imageHint": "player field"
+    },
+    {
+      "id": "27",
+      "description": "Blue and pink football shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1575493375535-8c9effa049e7?w=600&h=600&fit=crop",
+      "imageHint": "blue pink"
+    },
+    {
+      "id": "28",
+      "description": "Side view of a blue and pink football shoe",
+      "imageUrl": "https://images.unsplash.com/photo-1575493375534-19a997b6a654?w=600&h=600&fit=crop",
+      "imageHint": "pink shoe"
     }
   ]
 }

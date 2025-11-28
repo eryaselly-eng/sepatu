@@ -140,6 +140,16 @@ export const products: Product[] = [
     images: [PlaceHolderImages[24], PlaceHolderImages[25]],
     category: 'Sepak Bola',
   },
+  {
+    id: 'mills-espada-fg',
+    name: 'Espada FG',
+    brand: 'Mills',
+    description: 'Sepatu sepakbola MILLS "Espada" FG, dirancang untuk kecepatan dan kontrol yang luar biasa di lapangan. Kombinasi warna biru, pink, dan putih yang mencolok.',
+    price: 459000,
+    sizes: [8, 9, 10, 11, 12],
+    images: [PlaceHolderImages[26], PlaceHolderImages[27]],
+    category: 'Sepak Bola',
+  },
 ];
 
 export function getProductById(id: string) {
