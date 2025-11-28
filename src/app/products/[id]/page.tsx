@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { AddToCartForm } from '@/components/AddToCartForm';
 import { RecommendedProducts } from '@/components/RecommendedProducts';
 import { Suspense } from 'react';
+import { formatPrice } from '@/lib/utils';
 
 type ProductPageProps = {
   params: {
@@ -41,7 +42,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         <div className="sticky top-24">
           <Badge variant="secondary">{product.brand}</Badge>
           <h1 className="font-headline text-3xl md:text-4xl font-bold my-3">{product.name}</h1>
-          <p className="text-3xl font-bold text-primary mb-6">${product.price.toFixed(2)}</p>
+          <p className="text-3xl font-bold text-primary mb-6">{formatPrice(product.price)}</p>
           
           <div className="prose text-muted-foreground mb-8">
             <p>{product.description}</p>

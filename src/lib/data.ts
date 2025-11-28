@@ -8,7 +8,7 @@ export const products: Product[] = [
     brand: 'SepatuBrand',
     description:
       'A timeless classic for your daily run. Featuring a lightweight foam midsole and a breathable mesh upper, this shoe provides comfort and support mile after mile. The durable rubber outsole offers excellent traction on various surfaces.',
-    price: 120,
+    price: 1800000,
     sizes: [8, 9, 10, 11, 12],
     images: [PlaceHolderImages[0], PlaceHolderImages[1]],
     category: 'Running',
@@ -19,7 +19,7 @@ export const products: Product[] = [
     brand: 'City Kicks',
     description:
       'The perfect blend of style and comfort for your city adventures. With a sleek leather upper and a cushioned footbed, these sneakers will keep you looking and feeling great all day long. The versatile design pairs well with any casual outfit.',
-    price: 150,
+    price: 2250000,
     sizes: [7, 8, 9, 10, 11],
     images: [PlaceHolderImages[2], PlaceHolderImages[3]],
     category: 'Lifestyle',
@@ -30,7 +30,7 @@ export const products: Product[] = [
     brand: 'Hoops Co.',
     description:
       'Dominate the court with the Sky Jumper Pro. Engineered for explosive performance, this basketball shoe features a high-top design for ankle support, responsive cushioning for impact protection, and a herringbone traction pattern for superior grip.',
-    price: 180,
+    price: 2700000,
     sizes: [9, 10, 11, 12, 13],
     images: [PlaceHolderImages[4], PlaceHolderImages[5]],
     category: 'Basketball',
@@ -41,7 +41,7 @@ export const products: Product[] = [
     brand: 'SepatuBrand',
     description:
       'Experience the ultimate in minimalist running. The Stealth Runner X is incredibly lightweight and flexible, promoting a natural running form. The sock-like upper hugs your foot for a secure, comfortable fit.',
-    price: 140,
+    price: 2100000,
     sizes: [8, 9, 10, 11],
     images: [PlaceHolderImages[6], PlaceHolderImages[7]],
     category: 'Running',
@@ -52,7 +52,7 @@ export const products: Product[] = [
     brand: 'City Kicks',
     description:
       'Your go-to shoe for everyday wear. This classic canvas sneaker is simple, comfortable, and endlessly versatile. It features a durable canvas upper and a flexible vulcanized rubber sole. A must-have for any wardrobe.',
-    price: 90,
+    price: 1350000,
     sizes: [7, 8, 9, 10, 11, 12],
     images: [PlaceHolderImages[8], PlaceHolderImages[9]],
     category: 'Lifestyle',
@@ -63,7 +63,7 @@ export const products: Product[] = [
     brand: 'Hoops Co.',
     description:
       'Unleash your inner king on the court. The Court King V2 offers a secure lockdown fit, enhanced energy return, and a durable outsole designed for both indoor and outdoor play. Make a statement with every move.',
-    price: 195,
+    price: 2925000,
     sizes: [10, 11, 12, 13, 14],
     images: [PlaceHolderImages[10], PlaceHolderImages[11]],
     category: 'Basketball',
@@ -74,7 +74,7 @@ export const products: Product[] = [
     brand: 'SepatuBrand',
     description:
       'Conquer any trail with confidence. The Trail Blazer features a rugged, high-traction outsole, a waterproof upper to keep your feet dry, and a reinforced toe cap for protection against rocks and debris.',
-    price: 160,
+    price: 2400000,
     sizes: [8, 9, 10, 11, 12],
     images: [PlaceHolderImages[12], PlaceHolderImages[13]],
     category: 'Running',
@@ -85,7 +85,7 @@ export const products: Product[] = [
     brand: 'City Kicks',
     description:
       'Throw it back with the Retro Vibe 88. Inspired by classic 80s sneakers, this shoe combines a vintage look with modern comfort. The premium suede and leather upper adds a touch of luxury to your casual style.',
-    price: 130,
+    price: 1950000,
     sizes: [7, 8, 9, 10, 11],
     images: [PlaceHolderImages[14], PlaceHolderImages[15]],
     category: 'Lifestyle',

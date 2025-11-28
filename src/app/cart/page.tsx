@@ -8,6 +8,7 @@ import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { Minus, Plus, Trash2, ShoppingBag } from 'lucide-react';
+import { formatPrice } from '@/lib/utils';
 
 export default function CartPage() {
   const { cartItems, updateQuantity, removeFromCart, totalPrice, totalItems } = useCart();
@@ -51,7 +52,7 @@ export default function CartPage() {
                     <p className="text-sm text-muted-foreground">
                       {item.product.brand} - Size: {item.size}
                     </p>
-                    <p className="text-lg font-semibold text-primary mt-1">${item.product.price.toFixed(2)}</p>
+                    <p className="text-lg font-semibold text-primary mt-1">{formatPrice(item.product.price)}</p>
                   </div>
                   <Button variant="ghost" size="icon" onClick={() => removeFromCart(item.id)} aria-label={`Remove ${item.product.name} from cart`}>
                     <Trash2 className="h-5 w-5 text-muted-foreground hover:text-destructive" />
@@ -85,7 +86,7 @@ export default function CartPage() {
             <CardContent className="space-y-4">
               <div className="flex justify-between">
                 <span>Subtotal ({totalItems} items)</span>
-                <span>${totalPrice.toFixed(2)}</span>
+                <span>{formatPrice(totalPrice)}</span>
               </div>
               <div className="flex justify-between">
                 <span>Shipping</span>
@@ -94,7 +95,7 @@ export default function CartPage() {
               <Separator />
               <div className="flex justify-between font-bold text-lg">
                 <span>Total</span>
-                <span>${totalPrice.toFixed(2)}</span>
+                <span>{formatPrice(totalPrice)}</span>
               </div>
             </CardContent>
             <CardFooter>

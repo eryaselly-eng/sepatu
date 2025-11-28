@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import type { Product } from '@/lib/types';
-import { cn } from '@/lib/utils';
+import { cn, formatPrice } from '@/lib/utils';
 
 interface ProductCardProps {
   product: Product;
@@ -31,7 +31,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
           <h3 className="font-headline font-semibold text-lg leading-tight truncate">{product.name}</h3>
         </CardContent>
         <CardFooter className="p-4 pt-0">
-          <p className="text-lg font-semibold text-primary">${product.price.toFixed(2)}</p>
+          <p className="text-lg font-semibold text-primary">{formatPrice(product.price)}</p>
         </CardFooter>
       </Card>
     </Link>
