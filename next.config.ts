@@ -39,6 +39,12 @@ const nextConfig: NextConfig = {
         hostname: 'mills.co.id',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'down-id.img.susercontent.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
